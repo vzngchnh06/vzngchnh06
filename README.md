@@ -11,7 +11,7 @@ Sinh viên năm 3 ngành **Kỹ thuật Điện tử - Viễn thông**. Mình đ
 ![Git](https://img.shields.io/badge/Git_&_GitHub-181717?style=flat&logo=github&logoColor=white)
 
 * **Thiết kế & Mô phỏng mạch:** Sử dụng **Proteus** để vẽ sơ đồ nguyên lý (Schematic), chạy mô phỏng kiểm tra hoạt động và thiết kế mạch in (PCB Layout).
-* **Điện tử tương tự:** Tính toán thông số linh kiện, thiết kế mạch nguồn tuyến tính và mạch điều chỉnh điện áp.
+* **Điện tử tương tự:** Tính toán thông số linh kiện, thiết kế mạch.
 * **Lập trình:** Ngôn ngữ **C++ cơ bản** (nắm vững cú pháp, cấu trúc điều khiển, hàm, mảng và tư duy giải quyết bài toán).
 
 ---
