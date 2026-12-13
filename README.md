@@ -24,7 +24,7 @@ Sinh viên năm 3 ngành **Kỹ thuật Điện tử - Viễn thông**. Mình đ
   * Tính toán giá trị điện trở phân áp và tụ lọc để điều chỉnh dải điện áp đầu ra ổn định.
   * Vẽ sơ đồ nguyên lý và chạy mô phỏng kiểm tra đặc tuyến hoạt động trên Proteus.
   * Thiết kế hoàn chỉnh bản vẽ mạch in (PCB Layout), sắp xếp vị trí linh kiện và đi dây sẵn sàng cho quá trình làm mạch thực tế.
-* **Mã nguồn & File thiết kế:** []([https://github.com/vzngchnh06/Mach-dieu-chinh-dien-ap-LM317T/tree/main/Mach-dieu-chinh-dien-ap-LM317T](https://github.com/vzngchnh06/Mach-dieu-chinh-dien-ap-LM317T))
+* **Mã nguồn & File thiết kế:** [https://github.com/vzngchnh06/Mach-dieu-chinh-dien-ap-LM317T]([https://github.com/vzngchnh06/Mach-dieu-chinh-dien-ap-LM317T/tree/main/Mach-dieu-chinh-dien-ap-LM317T](https://github.com/vzngchnh06/Mach-dieu-chinh-dien-ap-LM317T))
 
 ---
 
