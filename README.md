@@ -1,6 +1,6 @@
 ## Xin chào, mình là Vũ Ngọc Chính 👋
 
-Sinh viên năm 3 ngành **Kỹ thuật Điện tử - Viễn thông**. Mình đang tập trung xây dựng nền tảng về thiết kế mạch điện tử, mô phỏng phần cứng và lập trình cơ bản, hướng tới cơ hội thực tập trong lĩnh vực **Thiết kế mạch (Hardware)** và **Hệ thống nhúng (Embedded)**.
+Sinh viên năm 3 ngành **Kỹ thuật Điện tử - Viễn thông**. Mình đang tập trung xây dựng nền tảng về thiết kế mạch điện tử, mô phỏng phần cứng và lập trình cơ bản, hướng tới cơ hội thực tập trong lĩnh vực **Lập trình vi mạch** và **Hệ thống nhúng**.
 
 ---
 
