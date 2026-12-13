@@ -1,16 +1,39 @@
-## Hi there 👋
+## Xin chào, mình là Vũ Ngọc Chính 👋
 
-<!--
-**vzngchnh06/vzngchnh06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sinh viên năm 3 ngành **Kỹ thuật Điện tử - Viễn thông**. Mình đang tập trung xây dựng nền tảng về thiết kế mạch điện tử, mô phỏng phần cứng và lập trình cơ bản, hướng tới cơ hội thực tập trong lĩnh vực **Thiết kế mạch (Hardware)** và **Hệ thống nhúng (Embedded)**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Kỹ năng & Công cụ
+
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![Proteus](https://img.shields.io/badge/Proteus_Design_Suite-1E88E5?style=flat)
+![Git](https://img.shields.io/badge/Git_&_GitHub-181717?style=flat&logo=github&logoColor=white)
+
+* **Thiết kế & Mô phỏng mạch:** Sử dụng **Proteus** để vẽ sơ đồ nguyên lý (Schematic), chạy mô phỏng kiểm tra hoạt động và thiết kế mạch in (PCB Layout).
+* **Điện tử tương tự:** Tính toán thông số linh kiện, thiết kế mạch nguồn tuyến tính và mạch điều chỉnh điện áp.
+* **Lập trình:** Ngôn ngữ **C++ cơ bản** (nắm vững cú pháp, cấu trúc điều khiển, hàm, mảng và tư duy giải quyết bài toán).
+
+---
+
+### 📌 Dự án đã thực hiện
+
+#### 1. Mạch điều chỉnh điện áp sử dụng IC LM317T
+* **Công cụ:** Proteus (ISIS & ARES).
+* **Nội dung thực hiện:**
+  * Tính toán giá trị điện trở phân áp và tụ lọc để điều chỉnh dải điện áp đầu ra ổn định.
+  * Vẽ sơ đồ nguyên lý và chạy mô phỏng kiểm tra đặc tuyến hoạt động trên Proteus.
+  * Thiết kế hoàn chỉnh bản vẽ mạch in (PCB Layout), sắp xếp vị trí linh kiện và đi dây sẵn sàng cho quá trình làm mạch thực tế.
+* **Mã nguồn & File thiết kế:** [Xem chi tiết tại Repository dự án](https://github.com)
+
+---
+
+### 🌱 Định hướng phát triển
+* Nâng cao kỹ năng lập trình C/C++ để ứng dụng vào lập trình vi điều khiển.
+* Thực hành thiết kế mạch in nhiều lớp và thi công phần cứng thực tế.
+
+---
+
+### 📫 Liên hệ
+* **Email:** [chinhvu878@gmail.com](mailto:chinhvu878@gmail.com)
+* **GitHub:** [github.com/vzngchnh06](https://github.com/vzngchnh06)
